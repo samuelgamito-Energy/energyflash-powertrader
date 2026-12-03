@@ -6,32 +6,32 @@
         </linearGradient>
     </defs>
   <line x1="40" y1="250.0" x2="660" y2="250.0" stroke="#1f2937" stroke-dasharray="3,3" stroke-width="1"/>
-  <line x1="40" y1="183.33333333333326" x2="660" y2="183.33333333333326" stroke="#1f2937" stroke-dasharray="3,3" stroke-width="1"/>
-  <line x1="40" y1="116.66666666666674" x2="660" y2="116.66666666666674" stroke="#1f2937" stroke-dasharray="3,3" stroke-width="1"/>
+  <line x1="40" y1="183.33333333333343" x2="660" y2="183.33333333333343" stroke="#1f2937" stroke-dasharray="3,3" stroke-width="1"/>
+  <line x1="40" y1="116.66666666666657" x2="660" y2="116.66666666666657" stroke="#1f2937" stroke-dasharray="3,3" stroke-width="1"/>
   <line x1="40" y1="50.0" x2="660" y2="50.0" stroke="#1f2937" stroke-dasharray="3,3" stroke-width="1"/>
-  <text x="40.0" y="275" text-anchor="end" transform="rotate(-45, 40.0, 275)" font-size="11" font-weight="bold" fill="#9ca3af">18/11</text>
-  <text x="143.33333333333331" y="275" text-anchor="end" transform="rotate(-45, 143.33333333333331, 275)" font-size="11" font-weight="bold" fill="#9ca3af">20/11</text>
-  <text x="246.66666666666666" y="275" text-anchor="end" transform="rotate(-45, 246.66666666666666, 275)" font-size="11" font-weight="bold" fill="#9ca3af">22/11</text>
-  <text x="350.0" y="275" text-anchor="end" transform="rotate(-45, 350.0, 275)" font-size="11" font-weight="bold" fill="#9ca3af">24/11</text>
-  <text x="453.3333333333333" y="275" text-anchor="end" transform="rotate(-45, 453.3333333333333, 275)" font-size="11" font-weight="bold" fill="#9ca3af">26/11</text>
-  <text x="556.6666666666666" y="275" text-anchor="end" transform="rotate(-45, 556.6666666666666, 275)" font-size="11" font-weight="bold" fill="#9ca3af">28/11</text>
-  <text x="660.0" y="275" text-anchor="end" transform="rotate(-45, 660.0, 275)" font-size="11" font-weight="bold" fill="#9ca3af">30/11</text>
-  <polygon points="40.0,250 40.0,223.06397306397304 91.66666666666666,160.84175084175092 143.33333333333331,114.51178451178464 195.0,95.7912457912459 246.66666666666666,85.42087542087538 298.3333333333333,96.32996632996631 350.0,76.93602693602693 401.6666666666667,143.06397306397304 453.3333333333333,141.71717171717177 505.0,181.04377104377113 556.6666666666666,156.53198653198652 608.3333333333334,133.23232323232335 660.0,155.8585858585859 660.0,250" fill="url(#gradGas)" />
-  <polyline points="40.0,223.06397306397304 91.66666666666666,160.84175084175092 143.33333333333331,114.51178451178464 195.0,95.7912457912459 246.66666666666666,85.42087542087538 298.3333333333333,96.32996632996631 350.0,76.93602693602693 401.6666666666667,143.06397306397304 453.3333333333333,141.71717171717177 505.0,181.04377104377113 556.6666666666666,156.53198653198652 608.3333333333334,133.23232323232335 660.0,155.8585858585859" fill="none" stroke="#f97316" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="40.0" cy="223.06397306397304" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
-  <text x="40.0" y="243.06397306397304" text-anchor="middle" font-size="12" font-weight="bold" fill="#38bdf8">79.65</text>
-  <circle cx="91.66666666666666" cy="160.84175084175092" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
-  <circle cx="143.33333333333331" cy="114.51178451178464" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
-  <circle cx="195.0" cy="95.7912457912459" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
-  <circle cx="246.66666666666666" cy="85.42087542087538" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
-  <circle cx="298.3333333333333" cy="96.32996632996631" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
-  <circle cx="350.0" cy="76.93602693602693" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
-  <text x="350.0" y="64.93602693602693" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffedd5">90.5</text>
-  <circle cx="401.6666666666667" cy="143.06397306397304" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
-  <circle cx="453.3333333333333" cy="141.71717171717177" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
-  <circle cx="505.0" cy="181.04377104377113" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
-  <circle cx="556.6666666666666" cy="156.53198653198652" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
-  <circle cx="608.3333333333334" cy="133.23232323232335" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
-  <circle cx="660.0" cy="155.8585858585859" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
-  <text x="660.0" y="143.8585858585859" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffedd5">84.64</text>
+  <text x="40.0" y="275" text-anchor="end" transform="rotate(-45, 40.0, 275)" font-size="11" font-weight="bold" fill="#9ca3af">20/11</text>
+  <text x="143.33333333333331" y="275" text-anchor="end" transform="rotate(-45, 143.33333333333331, 275)" font-size="11" font-weight="bold" fill="#9ca3af">22/11</text>
+  <text x="246.66666666666666" y="275" text-anchor="end" transform="rotate(-45, 246.66666666666666, 275)" font-size="11" font-weight="bold" fill="#9ca3af">24/11</text>
+  <text x="350.0" y="275" text-anchor="end" transform="rotate(-45, 350.0, 275)" font-size="11" font-weight="bold" fill="#9ca3af">26/11</text>
+  <text x="453.3333333333333" y="275" text-anchor="end" transform="rotate(-45, 453.3333333333333, 275)" font-size="11" font-weight="bold" fill="#9ca3af">28/11</text>
+  <text x="556.6666666666666" y="275" text-anchor="end" transform="rotate(-45, 556.6666666666666, 275)" font-size="11" font-weight="bold" fill="#9ca3af">30/11</text>
+  <text x="660.0" y="275" text-anchor="end" transform="rotate(-45, 660.0, 275)" font-size="11" font-weight="bold" fill="#9ca3af">02/12</text>
+  <polygon points="40.0,250 40.0,131.6709292412618 91.66666666666666,107.97101449275371 143.33333333333331,94.84228473998286 195.0,108.65302642796243 246.66666666666666,84.1005967604433 298.3333333333333,167.81756180733151 350.0,166.11253196930946 401.6666666666667,215.8994032395567 453.3333333333333,184.86786018755316 505.0,155.3708439897699 556.6666666666666,184.01534526854215 608.3333333333334,214.3648763853367 660.0,151.6197783461209 660.0,250" fill="url(#gradGas)" />
+  <polyline points="40.0,131.6709292412618 91.66666666666666,107.97101449275371 143.33333333333331,94.84228473998286 195.0,108.65302642796243 246.66666666666666,84.1005967604433 298.3333333333333,167.81756180733151 350.0,166.11253196930946 401.6666666666667,215.8994032395567 453.3333333333333,184.86786018755316 505.0,155.3708439897699 556.6666666666666,184.01534526854215 608.3333333333334,214.3648763853367 660.0,151.6197783461209" fill="none" stroke="#f97316" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="40.0" cy="131.6709292412618" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
+  <circle cx="91.66666666666666" cy="107.97101449275371" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
+  <circle cx="143.33333333333331" cy="94.84228473998286" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
+  <circle cx="195.0" cy="108.65302642796243" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
+  <circle cx="246.66666666666666" cy="84.1005967604433" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
+  <text x="246.66666666666666" y="72.1005967604433" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffedd5">90.5</text>
+  <circle cx="298.3333333333333" cy="167.81756180733151" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
+  <circle cx="350.0" cy="166.11253196930946" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
+  <circle cx="401.6666666666667" cy="215.8994032395567" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
+  <text x="401.6666666666667" y="235.8994032395567" text-anchor="middle" font-size="12" font-weight="bold" fill="#38bdf8">82.77</text>
+  <circle cx="453.3333333333333" cy="184.86786018755316" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
+  <circle cx="505.0" cy="155.3708439897699" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
+  <circle cx="556.6666666666666" cy="184.01534526854215" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
+  <circle cx="608.3333333333334" cy="214.3648763853367" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
+  <circle cx="660.0" cy="151.6197783461209" r="4" fill="#0b0f19" stroke="#f97316" stroke-width="2"/>
+  <text x="660.0" y="139.6197783461209" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffedd5">86.54</text>
 </svg>
